@@ -1,0 +1,7 @@
+n=1 k=1 count=1 nodes=2
+n=2 k=5 count=8 nodes=72
+n=2 k=6 count=0 nodes=35
+n=3 k=8 count=16 nodes=38354
+n=3 k=9 count=0 nodes=29512
+n=4 k=10 count=10960 nodes=48621921
+n=4 k=11 count=0 nodes=42010622

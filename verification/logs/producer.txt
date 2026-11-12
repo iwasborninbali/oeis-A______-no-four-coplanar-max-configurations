@@ -1,0 +1,7 @@
+n=1 M=1: labelled configurations 1 (nodes 2)
+n=2 M=5: labelled configurations 8 (nodes 72)
+n=2 M=6: labelled configurations 0 (nodes 35)
+n=3 M=8: labelled configurations 16 (nodes 38325)
+n=3 M=9: labelled configurations 0 (nodes 29485)
+n=4 M=10: labelled configurations 10960 (nodes 48621639)
+n=4 M=11: labelled configurations 0 (nodes 42010350)
