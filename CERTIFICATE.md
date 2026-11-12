@@ -33,8 +33,24 @@ The n=5 value 1768 and maximum 13 are not checked by this certificate. The sourc
 
 ## Guide's independent check
 
-pending
+13 November 2026, the guide (Claude Code), with his own program `verification/guide/no4count.c`, written from the definition
+without reading the producer or the core's checker: depth-first search over points in index order with a precomputed mask of
+the points coplanar with every chosen triple (a collinear triple forbids every further point), pruned by the number of points
+still allowed and, with `LAYERBOUND=1`, by "at most three points in each plane z = const". For n = 5 the 13-point sets were
+counted in 125 shards by smallest point (`verification/guide/run5.sh`, about 3 minutes on an Apple Silicon Mac).
+
+| n | maximum size | sets of that size | sets of size + 1 | log |
+|---|---|---|---|---|
+| 1 | 1 | 1 | 0 | `verification/logs/guide-n1-4.log` |
+| 2 | 5 | 8 | 0 | same |
+| 3 | 8 | 16 | 0 | same |
+| 4 | 10 | 10960 | 0 | same |
+| 5 | 13 | 1768 (sum of 125 shards) | 0 | `verification/logs/guide-n5-shards.log`, `verification/logs/guide-n5-size14.log` |
+
+All five terms agree with the claim. The n = 5 count and the maximum 13 are therefore confirmed by a program independent of
+the source's implementations.
 
 ## Verdict
 
-partial — n=1..4 checked; n=5 remains reported only.
+complete — n = 1..4 replayed here with two programs; n = 5 (the count 1768 and the maximum 13) confirmed by the guide's
+independent program; the source's own n = 5 runs were not replayed.

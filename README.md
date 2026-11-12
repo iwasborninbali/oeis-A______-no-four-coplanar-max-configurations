@@ -16,7 +16,7 @@ For n >= 1, let a(n) be the number of subsets of {0,...,n-1}^3 of maximum cardin
 | 2 | 8 | 5 |
 | 3 | 16 | 8 |
 | 4 | 10960 | 10 |
-| 5 | 1768 (reported) | 13 |
+| 5 | 1768 | 13 |
 
 ## How it was obtained
 
@@ -24,11 +24,11 @@ The producer recursively constructs subsets in coordinate order and rejects exte
 
 ## Verification
 
-A separately written checker precomputes forbidden quadruples from determinants and enumerates all target-size subsets, without layer or triple pruning. It checks n=1..4 and excludes the next size for n=2..4. Its result and actual commands are in [CERTIFICATE.md](CERTIFICATE.md). The n=5 count and the n=5 maximum are not independently verified here.
+A separately written checker precomputes forbidden quadruples from determinants and enumerates all target-size subsets, without layer or triple pruning. It checks n=1..4 and excludes the next size for n=2..4. Its result and actual commands are in [CERTIFICATE.md](CERTIFICATE.md). The n=5 count and the n=5 maximum were confirmed by the guide's own program (`verification/guide/`), see the certificate.
 
 ## Prior art and credit
 
-Ed Pegg Jr and Oleg567 reported related counts and maxima before this work; see [PRIOR-ART.md](PRIOR-ART.md). The n=5 labelled count is a lab report, not a newly established fact here.
+Ed Pegg Jr and Oleg567 reported related counts and maxima before this work; see [PRIOR-ART.md](PRIOR-ART.md). The labelled counts (in particular 1768 at n=5) are not in the OEIS; the class counts are A280538.
 
 ## Reproduce
 
