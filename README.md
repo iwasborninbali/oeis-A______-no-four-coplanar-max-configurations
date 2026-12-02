@@ -1,7 +1,7 @@
 # OEIS candidate (no A-number yet): maximum no-four-coplanar configurations
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted; no A-number yet** (lab registry, 1 Dec 2026).
+**OEIS status: not submitted; no A-number yet** (lab registry, 2 Dec 2026).
 
 - A______, number of maximum no-four-coplanar point sets in the n X n X n grid: **not-for-oeis** (2026-11-29: 29 Nov 2026: literature search, verdict follows: the labelled counts are the published classification up to symmetry (A280538; Mathematics Stack Exchange 553431, 2013) read with orbit sizes; five terms. The guide's decision: not submitted as a new sequence). Certificate: complete.
 
